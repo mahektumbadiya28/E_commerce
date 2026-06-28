@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Reset Password</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../assets/css/forgot.css">
+
+</head>
+<body>
+
+    <div class="reset-box">
+        <h2>Reset Your Password 🔒</h2>
+        <form action="forgot.php" method="post" onsubmit="return validateResetForm()">
+            <div class="form-group">
+                <label for="username">Username</label>
+                <input type="text" name="username" id="username" placeholder="Enter your username" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" name="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <button type="submit" class="submit-btn" name="sub">Submit</button>
+        </form>
+
+        <div class="link-box">
+            <p>Go back to <a href="login.php">Login</a></p>
+        </div>
+    </div>
+
+    <script>
+        function validateResetForm() {
+            const username = document.getElementById("username").value.trim();
+            const email = document.getElementById("email").value.trim();
+
+            if (username === "") {
+                alert("Please enter your username.");
+                return false;
+            }
+
+            if (email === "") {
+                alert("Please enter your email.");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<body>
+<link rel="stylesheet" href="../assets/css/insert.css">
+
+<div class="in-box">
+    <p>Enter Product Details</p>
+       
+    <form action="insert.php" method="post" enctype="multipart/form-data" onsubmit="return validchoice()">
+        <input type="text" name="name" placeholder="Enter Name">
+        <input type="text" name="about" placeholder="Enater Diskripsion">
+        <input type="number" step="0.01" name="price" placeholder="Enter price ">
+        <input type="file" name="img" accept="image/*" required>
+
+        <button name="Done" type="submit" class="Done">Done</button>
+    </form>
+
+    <script>
+        function validchoice() {
+            let name = document.getElementById("name");
+            let about= document.getElementById("about");
+            let price = document.getElementById("price");
+            let img = document.getElementById("img");
+
+            if (name.value === "" && about.value === "" && price.value ==="" && img.value === "") {
+                alert("Please inter Data ");
+                select.focus();
+                return false;
+            }
+            return true;
+        }
+    </script>
+
+</div>
+</body>

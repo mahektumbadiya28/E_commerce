@@ -1,0 +1,61 @@
+.hero {
+  background: linear-gradient(to right, #6dd5fa, #2980b9);
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+.hero .btn {
+  padding: 12px 24px;
+  background: white;
+  color: #2980b9;
+  border-radius: 5px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.featured {
+  padding: 40px 20px;
+  text-align: center;
+}
+.product-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.product-card {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 10px;
+  width: 200px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.product-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.services {
+  padding: 40px 20px;
+  background: #f8f8f8;
+  text-align: center;
+}
+.service-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.service {
+  width: 200px;
+}
+.service i {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #2980b9;
+}

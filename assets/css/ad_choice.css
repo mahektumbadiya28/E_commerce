@@ -1,0 +1,110 @@
+body {
+    background: linear-gradient(to right, hwb(249 7% 66%), #7edcfe);
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.choice-box {
+    width: 400px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 217, 255, 0.644), 0 0 15px rgba(251, 0, 255, 0.2);
+}
+
+.choice-box h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* label {
+  display: block;
+  text-align: center;
+}
+
+select {
+    display: block;
+    text-align: center;
+    margin-left: 25%;
+  width: 50%;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 2px solid #046126;
+  background-color: #ffffff;
+  color: #046126;
+  cursor: pointer;
+}
+
+.sub{
+    width: 30%;
+    margin-top: 10%;
+    margin-left: 35%;
+    padding: 12px;
+    border: none;
+    background: linear-gradient(to right, #23395d, #026aa7);
+    color: white;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.refer:hover {
+    background: linear-gradient(to right, #026aa7, #23395d);
+}
+
+option:focus {
+    border-color: #026aa7;
+    background-color: #e0f7fa; 
+    color: #000;
+}
+
+.form-group option.glow {
+    border: 1px solid #2980b9;
+    background-color: #e6f2ff;
+    box-shadow: 0 0 8px #00aaff;
+} */
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin: 20px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  font-size: 16px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn i {
+  margin-right: 10px;
+  align-items: center;
+  text-align: center;
+}
+
+/* Individual Colors */
+.insert { background-color: #80cd92; }
+.select { background-color: #86c4cd; }
+.update { background-color: #d5c184; color: #333; }
+.delete { background-color: #e5959d; }
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.form-group .btn.glow {
+    border: 1px solid #2980b9;
+    background-color: #e6f2ff;
+    box-shadow: 0 0 8px #00aaff;
+}
